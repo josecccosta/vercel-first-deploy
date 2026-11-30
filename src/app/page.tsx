@@ -25,7 +25,7 @@ export default function Home() {
       <Suspense fallback={<p>Loading...</p>}>
         <RequestTime />
       </Suspense>
-      <footer>Deployed from GitHub by Vercel - another version</footer>
+      <footer>Deployed from GitHub by Vercel - another version and footer</footer>
     </main>
   )
 }
