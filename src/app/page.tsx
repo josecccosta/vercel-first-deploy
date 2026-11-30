@@ -13,6 +13,7 @@ async function RequestTime() {
 }
 
 export default function Home() {
+  console.log("Logiig something");
   return (
     <main className={styles.main}>
       <h1>{appName}</h1>
@@ -25,7 +26,7 @@ export default function Home() {
       <Suspense fallback={<p>Loading...</p>}>
         <RequestTime />
       </Suspense>
-      <footer>Deployed from GitHub by Vercel - another version</footer>
+      <footer>Deployed from GitHub by Vercel - another version and footer</footer>
     </main>
   )
 }
