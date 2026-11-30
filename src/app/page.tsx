@@ -13,6 +13,7 @@ async function RequestTime() {
 }
 
 export default function Home() {
+  console.log("Logiig something");
   return (
     <main className={styles.main}>
       <h1>{appName}</h1>
